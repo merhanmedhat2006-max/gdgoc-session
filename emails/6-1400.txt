@@ -1,3 +1,5 @@
+Hi {{name}},
+
 النهاردة الساعة 7 ⏰
 
 فاضل 5 ساعات على السيشن. لو لسه ما سجلتش، سجل من هنا وخليك معانا — Eng. Kirolos Issac — Software Engineer at Google — مستنيك.
