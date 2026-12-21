@@ -50,6 +50,7 @@ f.addEventListener('submit', async (e) => {
 
     if (r.status === 201 || r.status === 204) {
       f.hidden = true;
+      document.getElementById('intro').hidden = true;
       done.hidden = false;
       document.getElementById('doneMsg').textContent =
         'هنبعتلك تذكير على ' + email + ' قبل السيشن. لو محتاج تعدّل حاجة، رد على نفس الإيميل.';
@@ -58,6 +59,7 @@ f.addEventListener('submit', async (e) => {
     }
     if (r.status === 409) {
       f.hidden = true;
+      document.getElementById('intro').hidden = true;
       done.hidden = false;
       document.getElementById('doneMsg').textContent =
         'الإيميل ده مسجل عندنا بالفعل (' + email + '). مفيش داعي تسجّل تاني — التذكيرات هتوصلك.';
@@ -77,6 +79,7 @@ document.getElementById('again').addEventListener('click', (e) => {
   e.preventDefault();
   f.reset();
   f.hidden = false;
+  document.getElementById('intro').hidden = false;
   done.hidden = true;
   err.hidden = true;
 });
