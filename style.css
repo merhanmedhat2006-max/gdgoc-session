@@ -1,0 +1,72 @@
+:root{
+  --navy:#0b1f3a; --navy-2:#12294f; --ink:#0f1b2d; --muted:#5b6b82;
+  --blue:#1a73e8; --blue-dark:#1558b0; --line:#e3e9f2; --bg:#eef2f8;
+  --green:#188038; --red:#c5221f;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;
+  background:
+    radial-gradient(1100px 500px at 85% -10%, #1d3f74 0%, transparent 60%),
+    radial-gradient(800px 400px at 0% 110%, #14315c 0%, transparent 55%),
+    var(--navy);
+  color:var(--ink);
+  -webkit-text-size-adjust:100%;
+  min-height:100dvh;
+  padding:0 0 28px;
+}
+.topbar{height:5px;background:linear-gradient(90deg,#4285f4 0 25%,#ea4335 25% 50%,#fbbc04 50% 75%,#34a853 75% 100%)}
+.brand{display:flex;align-items:center;gap:10px;padding:18px 18px 6px;max-width:620px;margin:0 auto}
+.brand img{width:34px;height:34px;border-radius:9px;background:#fff;padding:3px}
+.brand strong{display:block;color:#fff;font-size:15px;letter-spacing:.2px}
+.brand span{display:block;color:#a9bcd8;font-size:12px}
+main{max-width:620px;margin:0 auto;padding:6px 14px 0}
+.card{background:#fff;border-radius:20px;padding:20px;margin:14px 0;box-shadow:0 10px 30px rgba(4,16,34,.28)}
+.hero{padding:22px 20px}
+.eyebrow{margin:0 0 10px;font-size:12px;font-weight:700;color:var(--blue);letter-spacing:.4px}
+h1{font-size:26px;line-height:1.25;margin:0 0 10px;color:var(--navy);letter-spacing:-.3px}
+.lede{margin:0 0 10px;color:#3c4a5f;font-size:15px;line-height:1.75}
+.speaker{margin:0 0 16px;font-size:14px;color:var(--muted)}
+.speaker strong{color:var(--navy)}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.facts li{display:flex;align-items:center;gap:9px;background:#f3f7fd;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:14px;font-weight:600;color:#22344c}
+.ico{font-size:16px}
+h2{font-size:19px;margin:0 0 8px;color:var(--navy)}
+.hint{color:var(--muted);font-size:13.5px;line-height:1.7;margin:0 0 16px}
+form{display:grid;gap:14px}
+label{display:block;font-size:13.5px;font-weight:700;color:#2a3a51}
+label small{font-weight:400;color:#8290a4;font-size:12px}
+input[type=text],input[type=email],input[type=tel]{
+  display:block;width:100%;margin-top:7px;padding:13px 14px;font-size:16px;
+  border:1.5px solid var(--line);border-radius:13px;background:#fbfcfe;color:var(--ink);
+  font-family:inherit;transition:.15s;
+}
+input:focus{outline:none;border-color:var(--blue);background:#fff;box-shadow:0 0 0 4px #1a73e81f}
+fieldset{border:0;padding:0;margin:0}
+legend{font-size:13.5px;font-weight:700;color:#2a3a51;margin-bottom:8px;padding:0}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{position:relative;display:inline-flex;align-items:center;font-weight:600;font-size:14px;cursor:pointer}
+.chip input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chip span{display:inline-block;padding:9px 16px;border:1.5px solid var(--line);border-radius:999px;background:#fbfcfe;color:#41536b;transition:.15s}
+.chip input:checked+span{background:#e8f0fe;border-color:var(--blue);color:var(--blue-dark)}
+.chip input:focus-visible+span{box-shadow:0 0 0 4px #1a73e81f}
+button{
+  width:100%;margin-top:4px;padding:15px 18px;border:0;border-radius:14px;
+  background:linear-gradient(180deg,#1f7bf0,#1558b0);color:#fff;font-size:16.5px;font-weight:800;
+  font-family:inherit;cursor:pointer;box-shadow:0 8px 18px #1a73e833;transition:.15s;
+}
+button:hover{filter:brightness(1.05)}
+button:disabled{opacity:.65;cursor:progress}
+.err{margin:2px 0 0;color:var(--red);font-size:13.5px;font-weight:700}
+.fine{margin:0;color:#8a97a9;font-size:11.5px;line-height:1.6}
+.done{text-align:center;padding:8px 4px 4px}
+.tick{width:56px;height:56px;border-radius:50%;background:#e6f4ea;color:var(--green);font-size:30px;font-weight:800;display:grid;place-items:center;margin:4px auto 12px}
+.done a{color:var(--blue)}
+footer{max-width:620px;margin:0 auto;padding:6px 20px;text-align:center}
+footer p{margin:0;color:#8fa4c4;font-size:12px}
+@media(min-width:640px){
+  h1{font-size:31px}
+  .card{padding:24px}
+  main{padding-top:10px}
+}
