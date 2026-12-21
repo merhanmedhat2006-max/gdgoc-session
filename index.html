@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1f3a">
+<title>سيشن: إزاي تجهز نفسك لوظيفة في جوجل — GDG On Campus</title>
+<meta name="description" content="سيشن أونلاين مع م. كيرلس إسحاق عن التحضير لوظيفة في جوجل — الثلاثاء ٢٢ ديسمبر ٢٠٢٦، ٧:٠٠–٨:٠٠ م. سجّل وهنبعتلك تذكير.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar" aria-hidden="true"></div>
+
+<header class="brand">
+  <img src="mark.svg" alt="" width="34" height="34">
+  <div>
+    <strong>GDG On Campus</strong>
+    <span>Innovation University</span>
+  </div>
+</header>
+
+<main>
+  <section class="card hero">
+    <p class="eyebrow">سيشن أونلاين · مجاني</p>
+    <h1>How to Prepare for a Career at Google</h1>
+    <p class="lede">إزاي تجهّز نفسك بجد لوظيفة في جوجل: اللي بيتقاس، واللي بيتقال في الإنترفيو، واللي بيوقّع الناس.</p>
+    <p class="speaker">مع <strong>م. كيرلس إسحاق</strong></p>
+
+    <ul class="facts">
+      <li><span class="ico">📅</span> الثلاثاء ٢٢ ديسمبر ٢٠٢٦</li>
+      <li><span class="ico">🕖</span> ٧:٠٠ – ٨:٠٠ م (بتوقيت القاهرة)</li>
+      <li><span class="ico">💻</span> أونلاين</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>سجّل في السيشن</h2>
+    <p class="hint">التسجيل بياخد أقل من دقيقة. هنبعتلك تذكير على إيميلك: صباح يوم السيشن، وقبلها بساعة، وقبلها بنص ساعة.</p>
+
+    <form id="f" novalidate>
+      <label>الاسم
+        <input name="name" id="name" type="text" autocomplete="name" required maxlength="80" placeholder="اسمك بالكامل">
+      </label>
+
+      <label>الإيميل
+        <input name="email" id="email" type="email" autocomplete="email" inputmode="email" required maxlength="120" placeholder="you@example.com" dir="ltr">
+      </label>
+
+      <label>رقم الواتساب <small>(اختياري — لو عايز تذكير أسرع)</small>
+        <input name="whatsapp" id="whatsapp" type="tel" autocomplete="tel" inputmode="tel" maxlength="25" placeholder="+20 1xx xxx xxxx" dir="ltr">
+      </label>
+
+      <fieldset>
+        <legend>إنت إيه؟</legend>
+        <div class="chips" role="radiogroup" aria-label="الحالة الدراسية">
+          <label class="chip"><input type="radio" name="student_status" value="طالب" checked><span>طالب</span></label>
+          <label class="chip"><input type="radio" name="student_status" value="خريج"><span>خريج</span></label>
+          <label class="chip"><input type="radio" name="student_status" value="غير طالب"><span>غير طالب</span></label>
+        </div>
+      </fieldset>
+
+      <label>الجامعة / جهة العمل <small>(اختياري)</small>
+        <input name="university" id="university" type="text" maxlength="80" placeholder="مثال: جامعة الابتكار">
+      </label>
+
+      <button type="submit" id="go">سجّل في السيشن</button>
+      <p class="err" id="err" role="alert" hidden></p>
+      <p class="fine">بالضغط على تسجيل، إنت موافق إننا نبعتلك إيميلات عن السيشن دي بس.</p>
+    </form>
+
+    <div class="done" id="done" hidden>
+      <div class="tick" aria-hidden="true">✓</div>
+      <h2>تم التسجيل</h2>
+      <p id="doneMsg">هنبعتلك تذكير على إيميلك قبل السيشن.</p>
+      <p class="hint">لو حابب تسجّل حد تاني، اضغط <a href="#" id="again">هنا</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>GDG On Campus — Innovation University</p>
+</footer>
+
+<script src="signup.js"></script>
+</body>
+</html>
