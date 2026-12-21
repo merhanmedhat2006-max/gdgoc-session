@@ -1,3 +1,5 @@
+Hi {{name}},
+
 فاضل ساعة واحدة ⏳
 
 جهز قهوتك وقعدتك، السيشن بتبدأ 7:00. Eng. Kirolos Issac — Software Engineer at Google — مستنيك.
