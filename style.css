@@ -70,3 +70,6 @@ footer p{margin:0;color:#8fa4c4;font-size:12px}
   .card{padding:24px}
   main{padding-top:10px}
 }
+
+.join{display:block;margin:6px auto 10px;padding:14px 18px;border-radius:14px;background:#0b1f3a;color:#fff !important;text-decoration:none;font-weight:800;font-size:15.5px;box-shadow:0 8px 18px #0b1f3a2e}
+.join:hover{background:#12294f}
